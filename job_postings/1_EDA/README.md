@@ -94,8 +94,7 @@ Top 10 skills by number of distinct postings:
 
 - 🧱 SQL and Python are fundamental, each appearing in over two thirds of postings.
 - ☁️ Cloud platforms come next: Azure and AWS each sit at around a third of postings.
-- 📉 Below that the curve flattens, with no clear hierarchy of demand between Spark, Java, Airflow and the rest.
-- 🏢 Data warehousing is a theme, with Snowflake and Databricks both in the top 10.
+- 🏢 Data infrastructure and tooling make up the rest of the in-demand skills
 
 #### 2. What pays the most?
 
@@ -146,8 +145,8 @@ To combine the two, I scored each skill as median salary multiplied by the natur
 ### Actionable Insights
 
 1. Treat SQL and Python as the entry requirement. Python is the top-scoring skill and SQL the most requested, so the priority is depth (data modelling, pipelines, testing) rather than breadth.
-2. Learn Spark next. It is the clear leader for data processing, fifth for demand, and pays 127,500.
-3. Add Kafka for streaming. It has no real competitor, scores second overall and pays 137,500 on a sample of 432 salaried postings.
+2. Learn Spark next. It is the clear leader for data processing, fifth for demand, and pays $127,500.
+3. Add Kafka for streaming. It has no real competitor, scores second overall and pays $137,500 on a sample of 432 salaried postings.
 4. Pick one cloud platform. Azure and AWS are level on demand, salary and score, so the choice can follow my target employers.
 5. Learn Kubernetes or Docker as a differentiator. Both pay well above the Python median, and Kubernetes scores slightly higher.
 6. Treat Airflow, Snowflake and Databricks as later additions. All three have solid demand, but none pays notably more than the core stack.

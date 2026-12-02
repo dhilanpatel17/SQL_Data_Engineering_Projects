@@ -51,7 +51,6 @@ LIMIT 10;
 KEY TAKEAWAYS
 - SQL and Python are fundamental, appearing in over 2/3 of postings
 - Cloud infrastructure (azure and aws) are the next most sought after sitting at a third of job postings
-- Beyond these skills, the curve flattens with no real hierarchy of demand
-- Data warehousing is a theme that pops up with snowflake and databricks appearing in the top 10
+- Data infrastrucure and tooling make up the rest
 */
 

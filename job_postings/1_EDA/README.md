@@ -31,7 +31,7 @@ I needed to know three things so I could shape my learning path around evidence 
 
 This project analyses a **data warehouse** built using a **star schema** design:
 
-![alt text](image.png)
+![alt text](image-1.png)
 
 - **Fact Table:** `job_postings_fact`, the central table containing the job posting details
 - **Dimension Tables:**

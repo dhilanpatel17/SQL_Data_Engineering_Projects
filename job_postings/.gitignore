@@ -3,12 +3,12 @@
 *.duckdb.wal
 *.sqlite
 *.db
-
 # 📊 Raw data
 /data/raw/
 /data/tmp/
 /data/intermediate/
 /exports/
+dw_marts*
 
 # 🔐 Secrets
 .env

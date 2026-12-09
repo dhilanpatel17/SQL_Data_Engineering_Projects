@@ -50,7 +50,7 @@ models:
         description: Posting location; the grain.
       - name: postings
         description: Postings counted for the location.
-        
+
   - name: monthly_summary
     description: Monthly summary of job postings; one row per month.
     config:

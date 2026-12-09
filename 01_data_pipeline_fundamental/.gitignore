@@ -1,0 +1,41 @@
+# 🗄️ Local databases
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.db
+# 📊 Raw data
+/data/raw/
+/data/tmp/
+/data/intermediate/
+/exports/
+dw_marts*
+
+# 🔐 Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# 💻 System files
+.DS_Store
+Thumbs.db
+
+# 📂 Logs and temp files
+logs/
+tmp/
+*.log
+
+# ⚙️ Tooling (dbt, VS Code, venvs, etc.)
+target/
+.idea/
+.vscode/
+__pycache__/
+
+#learning
+GLOSSARY.md
+MISSION.md
+NOTES.md
+RESOURCES.md
+assets
+learning-records
+reference

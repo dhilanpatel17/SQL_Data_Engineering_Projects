@@ -1,0 +1,31 @@
+-- json
+
+with raw_skills_json as (
+    SELECT
+        '{"skill":"python", "type":"programming"}'::JSON as skill_json
+)
+SELECT
+    STRUCT_PACK (
+        skill := json_extract_string(skill_json, '$.skill'),
+        category := json_extract_string(skill_json, '$.category')
+    )
+FROM raw_skills_json;
+
+--JSON to array of structs
+with raw_json as (
+    SELECT
+    '[
+    {"skill":"python", "category":"programming"},
+    {"skill":"sql", "category":"query"},
+    {"skill":"java", "category":"programming"}
+    ]'::JSON as skills_json
+)
+SELECT
+    LIST (
+        STRUCT_PACK(
+            skill := json_extract_string(e.value, '$.skill'),
+            type := json_extract_string(e.value, '$.category')
+        )
+        ORDER BY json_extract_string(e.value, '$.skill')
+    ) AS skills
+    FROM raw_json, json_each(skills_json) AS e;
